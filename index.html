@@ -3,24 +3,24 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Waktu — Kumpulan Ulasan & Bahasan</title>
+  <title>Waktu — Kumpulan Ulasan &amp; Bahasan</title>
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
   <style>
     * { margin: 0; padding: 0; box-sizing: border-box; }
     body {
       font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
-      background: #f5f7fa;
+      background: #f4f7f5;
       color: #1f2937;
       line-height: 1.5;
     }
     .header {
-      background: linear-gradient(135deg, #1e1b4b, #312e81, #4338ca);
+      background: linear-gradient(135deg, #143628, #1f513b, #2d6a4f);
       color: #fff;
       padding: 40px 20px 32px;
       text-align: center;
     }
     .header h1 { font-size: 28px; font-weight: 700; margin-bottom: 8px; }
-    .header p { color: #e0e7ff; font-size: 15px; max-width: 640px; margin: 0 auto 18px; }
+    .header p { color: #d8f3dc; font-size: 15px; max-width: 640px; margin: 0 auto 18px; }
     .nav {
       display: flex;
       flex-wrap: wrap;
@@ -34,9 +34,9 @@
       padding: 7px 14px;
       border-radius: 999px;
       background: rgba(255, 255, 255, 0.14);
-      border: 1px solid rgba(255, 255, 255, 0.22);
+      border: 1px solid rgba(255, 255, 255, 0.24);
     }
-    .nav a:hover { background: rgba(255, 255, 255, 0.25); }
+    .nav a:hover { background: rgba(255, 255, 255, 0.24); }
     .container {
       max-width: 1120px;
       margin: 28px auto 56px;
@@ -59,19 +59,19 @@
       left: 14px;
       top: 50%;
       transform: translateY(-50%);
-      color: #6b7280;
+      color: #52796f;
     }
     .search-box input {
       width: 100%;
       padding: 11px 14px 11px 40px;
-      border: 1px solid #d1d5db;
+      border: 1px solid #cbd5d0;
       border-radius: 12px;
       background: #fff;
       font-size: 14px;
       outline: none;
     }
-    .search-box input:focus { border-color: #4338ca; }
-    .count { font-size: 13px; color: #4b5563; }
+    .search-box input:focus { border-color: #2d6a4f; }
+    .count { font-size: 13px; color: #354f52; }
     .grid {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
@@ -86,13 +86,13 @@
       padding: 22px;
       text-decoration: none;
       color: inherit;
-      border-top: 4px solid #4338ca;
-      box-shadow: 0 8px 20px rgba(15, 23, 42, 0.06);
+      border-top: 4px solid #2d6a4f;
+      box-shadow: 0 8px 20px rgba(20, 54, 40, 0.06);
       transition: transform 0.15s ease, box-shadow 0.15s ease;
     }
     .card:hover {
       transform: translateY(-3px);
-      box-shadow: 0 12px 24px rgba(15, 23, 42, 0.1);
+      box-shadow: 0 12px 24px rgba(20, 54, 40, 0.12);
     }
     .icon {
       width: 42px;
@@ -100,19 +100,19 @@
       border-radius: 12px;
       display: grid;
       place-items: center;
-      background: #eef2ff;
-      color: #4338ca;
+      background: #e6f2ec;
+      color: #1f513b;
       font-size: 18px;
     }
-    .title { font-size: 18px; font-weight: 700; color: #1e1b4b; }
-    .desc { font-size: 14px; color: #6b7280; }
+    .title { font-size: 18px; font-weight: 700; color: #143628; }
+    .desc { font-size: 14px; color: #52606d; }
     .footer {
       text-align: center;
-      color: #6b7280;
+      color: #52606d;
       font-size: 13px;
       padding: 0 20px 36px;
     }
-    .footer a { color: #4338ca; text-decoration: none; }
+    .footer a { color: #2d6a4f; text-decoration: none; }
   </style>
 </head>
 <body>
@@ -121,7 +121,6 @@
     <p>Catatan dan panduan praktis yang tersimpan di repository <strong>waktu</strong>.</p>
     <nav class="nav" aria-label="Navigasi utama">
       <a href="#daftar-ulasan">Semua Ulasan</a>
-      <a href="https://memaknai.github.io/kinerja/" target="_blank" rel="noopener">Portal Kinerja</a>
     </nav>
   </header>
 
@@ -131,36 +130,37 @@
         <i class="fa-solid fa-magnifying-glass"></i>
         <input type="search" id="cariUlasan" placeholder="Cari judul atau topik ulasan...">
       </div>
-      <div class="count" id="jumlahUlasan">4 ulasan tersedia</div>
+      <div class="count" id="jumlahUlasan">5 ulasan tersedia</div>
     </div>
 
     <div class="grid" id="gridUlasan">
       <a href="memahami-lansiademensia.html" class="card">
         <div class="icon"><i class="fa-solid fa-heart-pulse"></i></div>
-        <div class="title">1. Memahami Lansia Demensia</div>
+        <div class="title">Memahami Lansia Demensia</div>
         <div class="desc">Panduan Memahami Dinamika Pendampingan Lansia.</div>
       </a>
-     <a href="komunikasi-lansiademensia.html" class="card">
-        <div class="icon"><i class="fa-solid fa-kaaba"></i></div>
-        <div class="title">2. Komunikasi Lansia Demensia</div>
+
+      <a href="komunikasi-lansiademensia.html" class="card">
+        <div class="icon"><i class="fa-solid fa-comments"></i></div>
+        <div class="title">Komunikasi Lansia Demensia</div>
         <div class="desc">Meningkatkan Kedewasaan Pendampingan</div>
       </a>
-      
+
       <a href="persiapan-haji.html" class="card">
         <div class="icon"><i class="fa-solid fa-kaaba"></i></div>
-        <div class="title">2. Persiapan Haji</div>
+        <div class="title">Persiapan Haji</div>
         <div class="desc">Catatan kesiapan fisik, administrasi, mental, dan manasik ibadah haji.</div>
       </a>
 
       <a href="tentang-waris.html" class="card">
         <div class="icon"><i class="fa-solid fa-scale-balanced"></i></div>
-        <div class="title">3. Tentang Waris</div>
+        <div class="title">Tentang Waris</div>
         <div class="desc">Ringkasan konsep dasar, prinsip pembagian, dan hal penting terkait waris.</div>
       </a>
 
       <a href="penyelenggaraan-jenazah.html" class="card">
         <div class="icon"><i class="fa-solid fa-hands-praying"></i></div>
-        <div class="title">4. Penyelenggaraan Jenazah</div>
+        <div class="title">Penyelenggaraan Jenazah</div>
         <div class="desc">Panduan praktis tahapan pengurusan jenazah dari awal hingga pemakaman.</div>
       </a>
     </div>
