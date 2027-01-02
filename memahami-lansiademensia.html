@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Panduan Praktis Pendamping Lansia dengan Demensia</title>
+<style>
+:root{--ink:#172b3a;--muted:#627382;--bg:#f3f6f7;--paper:#fff;--teal:#126b68;--teal2:#dff2ef;--amber:#a45a13;--amberbg:#fff1df;--red:#a33e43;--redbg:#ffeaeb;--line:#dce5e8;--navy:#17394a;--shadow:0 12px 34px rgba(25,55,68,.09)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.62 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
+header{background:linear-gradient(125deg,#123b4c,#126b68 70%,#3b8980);color:white;padding:44px 22px 38px}
+.hero,.wrap{max-width:1080px;margin:auto}.eyebrow{text-transform:uppercase;letter-spacing:.14em;font-size:11px;font-weight:800;opacity:.8}
+h1{font-size:clamp(30px,5vw,48px);line-height:1.08;letter-spacing:-.035em;margin:12px 0;max-width:760px}
+header p{max-width:720px;color:#e1f1ef;font-size:16px;margin:0}
+.hero-tags{display:flex;gap:8px;flex-wrap:wrap;margin-top:22px}.tag{border:1px solid #ffffff55;border-radius:99px;padding:5px 11px;font-size:12px;color:#effbf9}
+.wrap{padding:24px 18px 70px}.layout{display:grid;grid-template-columns:230px 1fr;gap:22px;align-items:start}
+nav{position:sticky;top:14px;background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:14px;box-shadow:var(--shadow)}
+nav strong{display:block;font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:.08em;margin:3px 8px 8px}
+nav a{display:block;padding:8px 10px;border-radius:9px;color:#34505d;text-decoration:none;font-size:13px}
+nav a:hover{background:var(--teal2);color:var(--teal)}
+main{min-width:0}.section{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:24px;margin-bottom:18px;box-shadow:0 5px 18px rgba(25,55,68,.035);scroll-margin-top:18px}
+.kicker{font-size:11px;text-transform:uppercase;letter-spacing:.12em;color:var(--teal);font-weight:850}
+h2{font-size:25px;line-height:1.2;letter-spacing:-.025em;margin:5px 0 12px}
+h3{font-size:17px;margin:0 0 7px;line-height:1.3}
+p{margin:7px 0 12px}.muted{color:var(--muted)}.small{font-size:12px;color:var(--muted)}
+.callout{padding:14px 16px;border-radius:12px;background:var(--teal2);border-left:4px solid var(--teal);margin:14px 0}
+.warn{background:var(--amberbg);border-left-color:#d18a32}.danger{background:var(--redbg);border-left-color:var(--red)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.card{border:1px solid var(--line);border-radius:13px;padding:15px;background:#fff}
+.card p:last-child{margin-bottom:0}.pill{display:inline-block;border-radius:99px;padding:3px 9px;font-size:11px;font-weight:800;background:#edf3f5;color:#49616c}
+.pill.green{background:#e1f3eb;color:#176a4c}.pill.orange{background:#fff0dc;color:#96540f}.pill.red{background:#ffe8e9;color:#a33e43}
+ul{padding-left:20px;margin:8px 0}li{margin:5px 0}
+table{width:100%;border-collapse:collapse;font-size:13px}th,td{padding:10px 9px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}th{background:#f4f8f8;color:#36515d;font-size:12px}
+.stage{display:grid;grid-template-columns:42px 1fr;gap:12px;align-items:start;margin:13px 0}.num{height:38px;width:38px;border-radius:12px;display:grid;place-items:center;background:var(--teal2);color:var(--teal);font-weight:900}
+.stage:nth-of-type(3) .num{background:var(--amberbg);color:var(--amber)}.stage:nth-of-type(4) .num{background:var(--redbg);color:var(--red)}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:12px}.do{background:#edf7f2;border:1px solid #d6ebe0;border-radius:12px;padding:13px}.dont{background:#fff1f0;border:1px solid #f2d9d7;border-radius:12px;padding:13px}
+details{border:1px solid var(--line);border-radius:12px;margin:9px 0;overflow:hidden}summary{cursor:pointer;list-style:none;padding:13px 15px;font-weight:750;display:flex;justify-content:space-between;gap:12px}summary::-webkit-details-marker{display:none}summary:after{content:"＋";color:var(--teal);font-size:18px}details[open] summary:after{content:"−"}details .inside{padding:0 15px 14px;color:#435965}
+.scenario{background:#f5f8f9;border-radius:11px;padding:12px;margin:9px 0}.scenario b{color:var(--navy)}
+.checklist label{display:flex;gap:10px;align-items:flex-start;padding:9px 0;border-bottom:1px solid #edf1f2;cursor:pointer}.checklist input{margin-top:5px;accent-color:var(--teal);width:17px;height:17px;flex:none}.checklist label:has(input:checked) span{text-decoration:line-through;color:#84939a}
+.progress{height:8px;background:#e8eff1;border-radius:20px;overflow:hidden;margin:12px 0 5px}.bar{height:100%;width:0;background:linear-gradient(90deg,#126b68,#5aa89a);transition:width .2s}
+.btn{border:0;border-radius:10px;background:var(--teal);color:#fff;padding:10px 14px;font-weight:750;cursor:pointer}.btn.secondary{background:#eaf1f2;color:#294b58}
+footer{color:var(--muted);font-size:12px;text-align:center;padding:18px}
+@media(max-width:780px){.layout{grid-template-columns:1fr}nav{position:static;display:flex;gap:3px;overflow:auto;white-space:nowrap;padding:8px}nav strong{display:none}nav a{font-size:12px}.section{padding:19px}.grid,.split{grid-template-columns:1fr}header{padding:34px 20px}}
+@media print{body{background:white}.layout{display:block}nav,.btn{display:none}.section{box-shadow:none;break-inside:avoid}.section{border:1px solid #ccc}header{background:#174d59!important;print-color-adjust:exact}}
+</style>
+</head>
+<body>
+<header><div class="hero">
+<div class="eyebrow">Pegangan cepat keluarga & caregiver</div>
+<h1>Merawat dengan memahami,<br> bukan sekadar membantu.</h1>
+<p>Panduan praktis memahami demensia, mengenali tingkat kebutuhan pendampingan, merespons perilaku sehari-hari, dan melihat hal-hal kecil yang sering terlewat.</p>
+<div class="hero-tags"><span class="tag">Praktis untuk digunakan harian</span><span class="tag">Berpusat pada martabat lansia</span><span class="tag">Termasuk perawatan caregiver</span></div>
+</div></header>
+<div class="wrap"><div class="layout">
+<nav aria-label="Navigasi panduan"><strong>Isi panduan</strong>
+<a href="#pahami">Memahami demensia</a><a href="#tingkat">Tingkat demensia</a><a href="#respons">Cara merespons</a><a href="#terlewat">Yang sering terlewat</a><a href="#harian">Cek harian</a><a href="#caregiver">Jaga caregiver</a><a href="#darurat">Kapan cari bantuan</a>
+</nav>
+<main>
+<section class="section" id="pahami"><div class="kicker">01 · Cara pandang</div><h2>Memahami lansia dengan demensia</h2>
+<p>Demensia bukan sekadar sering lupa. Demensia adalah kumpulan gejala akibat gangguan fungsi otak yang memengaruhi ingatan, berpikir, bahasa, orientasi, penilaian, emosi, dan kemampuan menjalani aktivitas sehari-hari.</p>
+<div class="callout"><b>Prinsip utama:</b> perilaku yang tampak “sulit” sering merupakan cara lansia menyampaikan kebutuhan yang tidak mampu ia jelaskan. Cari penyebabnya sebelum menilai perilakunya.</div>
+<div class="grid">
+<div class="card"><h3>Yang mungkin berubah</h3><ul><li>Mengingat kejadian baru.</li><li>Memahami urutan atau instruksi.</li><li>Mengenali waktu dan tempat.</li><li>Mengatur emosi dan mengambil keputusan.</li><li>Melakukan aktivitas yang dulu biasa.</li></ul></div>
+<div class="card"><h3>Yang tetap perlu dihormati</h3><ul><li>Perasaan dan harga diri.</li><li>Preferensi, kebiasaan, dan riwayat hidup.</li><li>Kebutuhan privasi dan rasa aman.</li><li>Kemampuan yang masih tersisa.</li><li>Hak untuk dilibatkan dalam keputusan.</li></ul></div>
+</div>
+<p class="muted small">Demensia bukan bagian normal dari penuaan. Tidak semua lupa berarti demensia; diagnosis dan penyebabnya perlu dinilai tenaga kesehatan.</p>
+</section>
+
+<section class="section" id="tingkat"><div class="kicker">02 · Kenali kebutuhan</div><h2>Tiga tingkat demensia — dan cara menyesuaikan bantuan</h2>
+<p>Gambaran ini bersifat umum. Seseorang bisa menunjukkan ciri dari beberapa tingkat sekaligus. Tingkat keparahan ditentukan dari gabungan fungsi kognitif dan kemampuan sehari-hari, bukan dari satu gejala atau satu skor tes.</p>
+<div class="stage"><div class="num">1</div><div><h3>Ringan <span class="pill green">Bantuan ringan</span></h3><p>Sering lupa percakapan atau kejadian baru, mengulang pertanyaan, salah menaruh barang, kesulitan mengatur urusan yang rumit. Umumnya masih mengenali orang dekat dan cukup mandiri dalam aktivitas dasar.</p><b>Fokus pendamping:</b> bantu mengingat tanpa mengambil alih. Gunakan kalender, rutinitas, label sederhana, dan pengingat. Beri waktu untuk menyelesaikan tugas sendiri.</div></div>
+<div class="stage"><div class="num">2</div><div><h3>Sedang <span class="pill orange">Bantuan terarah</span></h3><p>Lebih sering bingung tentang waktu atau tempat, mengulang cerita, kesulitan mengikuti percakapan panjang, bisa curiga atau mudah gelisah, dan mulai membutuhkan arahan untuk mandi, berpakaian, makan, atau aktivitas lain.</p><b>Fokus pendamping:</b> satu instruksi setiap kali, pilihan sederhana, rutinitas konsisten, pengawasan sesuai risiko. Bantu bagian yang sulit, bukan otomatis mengambil alih semuanya.</div></div>
+<div class="stage"><div class="num">3</div><div><h3>Berat <span class="pill red">Bantuan intensif</span></h3><p>Komunikasi dan pengenalan dapat sangat terbatas; ketergantungan dalam aktivitas harian meningkat. Mobilitas, makan, dan menelan dapat ikut terganggu.</p><b>Fokus pendamping:</b> kenyamanan, keselamatan, kebersihan, nutrisi dan hidrasi sesuai kemampuan, pencegahan luka tekan, serta komunikasi melalui ekspresi dan isyarat.</div></div>
+<div class="callout warn"><b>Jangan terpaku pada label.</b> Dua orang dengan “demensia sedang” bisa membutuhkan bantuan berbeda. Amati apa yang masih bisa dilakukan, apa yang sulit, dan risiko yang muncul.</div>
+<h3>Nilai fungsi, bukan hanya ingatan</h3>
+<table><thead><tr><th>Area yang diamati</th><th>Pertanyaan praktis</th></tr></thead><tbody>
+<tr><td>Memori & orientasi</td><td>Apakah lupa kejadian baru? Masih mengenali rumah dan orang dekat?</td></tr>
+<tr><td>Komunikasi</td><td>Apakah memahami percakapan sederhana dan menyampaikan kebutuhan?</td></tr>
+<tr><td>Aktivitas harian</td><td>Masih bisa makan, mandi, berpakaian, ke toilet, dan berjalan?</td></tr>
+<tr><td>Perilaku & emosi</td><td>Apa pemicu gelisah, marah, curiga, atau menarik diri?</td></tr>
+<tr><td>Keselamatan</td><td>Ada risiko jatuh, tersesat, lupa kompor, atau salah minum obat?</td></tr>
+</tbody></table>
+</section>
+
+<section class="section" id="respons"><div class="kicker">03 · Respons sehari-hari</div><h2>Respons yang membantu — bukan memperuncing keadaan</h2>
+<p>Gunakan pola singkat: <b>berhenti → amati → validasi → sederhanakan → tawarkan bantuan.</b></p>
+<div class="split"><div class="do"><h3>✓ Lakukan</h3><ul><li>Dekati dari depan, sebut nama dengan lembut.</li><li>Gunakan kalimat pendek dan nada tenang.</li><li>Satu pertanyaan atau instruksi dalam satu waktu.</li><li>Beri jeda agar lansia memproses.</li><li>Akui perasaannya, lalu tawarkan pilihan.</li><li>Jaga privasi dan minta izin sebelum membantu.</li></ul></div><div class="dont"><h3>✕ Hindari</h3><ul><li>Menguji ingatan atau mempermalukan.</li><li>Berdebat untuk membuktikan lansia salah.</li><li>Membentak, mengancam, atau terburu-buru.</li><li>Mengerumuni atau bicara bersamaan.</li><li>Memaksa saat lansia sedang kewalahan.</li><li>Menganggap semua penolakan sebagai “keras kepala”.</li></ul></div></div>
+<details><summary>Jika lansia mengulang pertanyaan atau cerita</summary><div class="inside"><div class="scenario"><b>Hindari:</b> “Sudah berapa kali ditanyakan? Kan tadi sudah dijawab!”</div><div class="scenario"><b>Coba:</b> “Iya, nanti kita berangkat. Sekarang kita duduk dulu, ya.” Tulis informasi penting di tempat yang mudah dilihat jika membantu.</div>Jangan menganggap pengulangan sebagai tindakan sengaja. Bisa jadi lansia tidak menyimpan jawaban sebelumnya atau sedang mencari rasa aman.</div></details>
+<details><summary>Jika lansia menuduh barangnya dicuri</summary><div class="inside"><div class="scenario"><b>Hindari:</b> “Tidak ada yang mengambil! Jangan menuduh terus.”</div><div class="scenario"><b>Coba:</b> “Pasti tidak enak kalau barangnya tidak ketemu. Mari kita cari bersama.”</div>Periksa lokasi yang biasa, siapkan tempat khusus untuk barang penting, dan hindari mempermalukan.</div></details>
+<details><summary>Jika menolak mandi atau makan</summary><div class="inside"><div class="scenario"><b>Hindari:</b> memaksa, mengancam, atau langsung menyimpulkan lansia sengaja menolak.</div><div class="scenario"><b>Coba:</b> cari penyebab: dingin, nyeri, malu, lelah, makanan sulit dikunyah, mual, atau waktu yang kurang tepat. Tawarkan pilihan kecil dan coba lagi setelah jeda.</div></div></details>
+<details><summary>Jika marah atau gelisah</summary><div class="inside">Kurangi suara dan kerumunan, jaga jarak aman, gunakan nada tenang, beri ruang, dan alihkan ke kegiatan yang familiar. Jangan menyentuh tiba-tiba bila sentuhan membuatnya makin tertekan. Catat pemicu dan apa yang menenangkan.</div></details>
+</section>
+
+<section class="section" id="terlewat"><div class="kicker">04 · Titik buta caregiver</div><h2>Hal penting yang sering terabaikan</h2>
+<p>Sering kali penyebabnya bukan tidak peduli, melainkan kurang pengetahuan, terburu-buru, rutinitas yang padat, atau kelelahan pendamping.</p>
+<div class="grid">
+<div class="card"><h3>01 · Nyeri yang tidak terucap</h3><p>Lansia mungkin tidak bisa menjelaskan sakit gigi, nyeri sendi, luka, atau sakit perut. Perhatikan meringis, menolak bergerak, perubahan tidur, atau perubahan perilaku.</p></div>
+<div class="card"><h3>02 · Makan dan minum</h3><p>Jangan hanya melihat apakah piring kosong. Amati kemampuan mengunyah, batuk saat minum, mulut kering, berat badan, dan pola buang air.</p></div>
+<div class="card"><h3>03 · Pendengaran dan penglihatan</h3><p>Kacamata kotor atau alat bantu dengar tidak terpakai dapat membuat lansia tampak bingung, tidak kooperatif, atau menarik diri.</p></div>
+<div class="card"><h3>04 · Terlalu banyak stimulasi</h3><p>TV keras, banyak orang bicara, pertanyaan bertubi-tubi, dan aktivitas panjang bisa memicu kewalahan. Suasana tenang sering lebih membantu.</p></div>
+<div class="card"><h3>05 · Kemandirian yang dicabut</h3><p>Melakukan semuanya untuk lansia memang cepat, tetapi bisa mengurangi kesempatan menggunakan kemampuan yang masih ada. Beri waktu dan bantuan secukupnya.</p></div>
+<div class="card"><h3>06 · Perubahan kecil</h3><p>Catat perubahan nafsu makan, tidur, jalan, buang air, minat, atau suasana hati. Perubahan baru bisa menjadi petunjuk masalah kesehatan.</p></div>
+<div class="card"><h3>07 · Lingkungan tidak aman</h3><p>Lantai licin, pencahayaan redup, kabel, tangga, obat dan kompor yang mudah dijangkau meningkatkan risiko. Atur lingkungan, bukan hanya mengawasi orangnya.</p></div>
+<div class="card"><h3>08 · Martabat dan privasi</h3><p>Jangan membicarakan lansia seolah ia tidak hadir, menertawakan kekeliruannya, atau membuka pakaian tanpa penjelasan dan izin sebisanya.</p></div>
+<div class="card"><h3>09 · Serah terima yang buruk</h3><p>Tanpa catatan bersama, obat bisa terlewat atau diberikan dua kali, perubahan perilaku tidak tersampaikan, dan rutinitas menjadi tidak konsisten.</p></div>
+<div class="card"><h3>10 · Kelelahan pendamping</h3><p>Kesabaran menurun ketika caregiver kurang tidur, tidak punya jeda, atau memikul semua tugas sendiri. Ini perlu ditangani, bukan disangkal.</p></div>
+</div>
+<div class="callout warn"><b>Catatan penting:</b> perubahan bingung atau perilaku yang mendadak dalam hitungan jam/hari bukan otomatis progresi demensia. Pertimbangkan delirium akibat infeksi, dehidrasi, nyeri, efek obat, atau gangguan medis lain dan segera minta penilaian tenaga kesehatan.</div>
+</section>
+
+<section class="section" id="harian"><div class="kicker">05 · Alat bantu</div><h2>Cek singkat pendampingan harian</h2>
+<p class="muted">Centang hal yang sudah diperhatikan hari ini. Ini pengingat, bukan penilaian klinis.</p>
+<div class="checklist" id="checks">
+<label><input type="checkbox"><span><b>Kebutuhan dasar:</b> makan, minum, kebersihan, toilet, dan kenyamanan terpenuhi.</span></label>
+<label><input type="checkbox"><span><b>Obat:</b> diberikan sesuai instruksi dan dicatat; tidak menggandakan dosis bila ragu.</span></label>
+<label><input type="checkbox"><span><b>Gerak:</b> ada kesempatan bergerak sesuai kemampuan dan risiko jatuh.</span></label>
+<label><input type="checkbox"><span><b>Interaksi:</b> ada percakapan atau kegiatan bermakna tanpa memaksa.</span></label>
+<label><input type="checkbox"><span><b>Martabat:</b> lansia diberi pilihan dan kesempatan melakukan hal yang masih mampu.</span></label>
+<label><input type="checkbox"><span><b>Pengamatan:</b> perubahan fisik, emosi, tidur, makan, dan buang air diperhatikan.</span></label>
+<label><input type="checkbox"><span><b>Lingkungan:</b> jalur berjalan aman, pencahayaan cukup, benda berbahaya diamankan.</span></label>
+<label><input type="checkbox"><span><b>Serah terima:</b> informasi penting disampaikan kepada pendamping berikutnya.</span></label>
+<label><input type="checkbox"><span><b>Jeda caregiver:</b> pendamping mendapat waktu istirahat atau pengganti.</span></label>
+</div>
+<div class="progress"><div class="bar" id="bar"></div></div><div class="small" id="count">0 dari 9 hal diperiksa</div>
+</section>
+
+<section class="section" id="caregiver"><div class="kicker">06 · Pendamping juga perlu dijaga</div><h2>Ketika caregiver mulai kehabisan tenaga</h2>
+<p>Kelelahan dapat membuat pendamping lebih mudah tersulut, menghindari interaksi, atau mengabaikan kebutuhan. Jangan menunggu sampai kehilangan kendali.</p>
+<div class="grid">
+<div class="card"><h3>Tanda perlu jeda</h3><ul><li>Mudah marah pada hal kecil.</li><li>Merasa kesal sebelum mulai merawat.</li><li>Sering kurang tidur atau sakit.</li><li>Merasa sendirian dan tidak dihargai.</li><li>Mulai membentak atau mengancam.</li></ul></div>
+<div class="card"><h3>Langkah realistis</h3><ul><li>Amankan lansia, lalu ambil jeda singkat.</li><li>Minta anggota keluarga mengambil alih.</li><li>Bagi tugas secara jelas dan tertulis.</li><li>Jadwalkan waktu istirahat pengganti.</li><li>Bicarakan beban sebelum menjadi konflik.</li></ul></div>
+</div>
+<div class="callout"><b>Kalimat pegangan caregiver:</b> “Saya sedang lelah. Saya perlu berhenti sebentar dan meminta bantuan. Saya tidak harus menyelesaikan semuanya sendirian.”</div>
+<p><b>Jika merasa akan membentak atau bertindak kasar:</b> hentikan interaksi, pastikan lansia berada di tempat aman, panggil orang lain untuk mengambil alih. Jangan meninggalkan lansia berisiko tanpa pengawasan.</p>
+</section>
+
+<section class="section" id="darurat"><div class="kicker">07 · Kapan perlu bantuan</div><h2>Jangan tunggu jika ada perubahan mendadak</h2>
+<div class="card" style="border-color:#efc9c9;background:#fffafa"><h3 style="color:#a33e43">Segera cari pertolongan medis jika:</h3><ul><li>Kebingungan mendadak atau kesadaran menurun.</li><li>Wajah mencong, kelemahan satu sisi, atau bicara pelo mendadak.</li><li>Sesak berat, nyeri dada, pingsan, atau kejang.</li><li>Jatuh dengan benturan kepala, terutama bila memakai obat pengencer darah.</li><li>Tidak mampu menelan, tersedak berulang, atau tanda dehidrasi berat.</li><li>Demam atau gejala infeksi disertai perubahan kondisi yang nyata.</li></ul></div>
+<p>Untuk penilaian rutin, konsultasikan ke dokter bila fungsi menurun, perilaku berubah, berat badan turun, sering jatuh, tidur terganggu, atau ada dugaan efek samping obat. Pemeriksaan dapat mencakup evaluasi kognitif, fungsi harian, obat, pendengaran/penglihatan, nutrisi, dan penyebab medis yang dapat ditangani.</p>
+<div class="callout"><b>Ingat:</b> tujuan pendampingan bukan memaksa lansia kembali seperti dahulu. Tujuannya menjaga keselamatan, kemampuan yang masih ada, hubungan yang hangat, dan kualitas hidup hari demi hari.</div>
+</section>
+<section class="section"><div class="kicker">Pegangan terakhir</div><h2>Lima pertanyaan sebelum menyebut lansia “sulit diatur”</h2>
+<ol><li>Apakah ia memahami apa yang saya minta?</li><li>Apakah ada nyeri, takut, lelah, lapar, haus, atau tidak nyaman?</li><li>Apakah lingkungan terlalu ramai atau membingungkan?</li><li>Apakah saya memberi cukup waktu dan pilihan?</li><li>Apakah saya sendiri sedang terlalu lelah untuk merespons dengan tenang?</li></ol>
+<p class="muted small">Materi edukasi keluarga, bukan pengganti diagnosis atau instruksi dokter. Tingkat demensia dan rencana perawatan sebaiknya dinilai bersama tenaga kesehatan. Rujukan pengembangan: WHO iSupport for Dementia; Alzheimer’s Association — komunikasi, aktivitas, dan dukungan caregiver.</p>
+</section>
+</main></div><footer>Panduan praktis pendamping lansia dengan demensia · Gunakan bersama penilaian tenaga kesehatan dan kesepakatan keluarga.</footer></div>
+<script>
+const checks=[...document.querySelectorAll('#checks input')],bar=document.getElementById('bar'),count=document.getElementById('count');
+function update(){let n=checks.filter(x=>x.checked).length;bar.style.width=(n/checks.length*100)+'%';count.textContent=n+' dari '+checks.length+' hal diperiksa';}
+checks.forEach(x=>x.addEventListener('change',update));update();
+</script>
+</body></html>
